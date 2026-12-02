@@ -1,42 +1,33 @@
 Refund and Cancellation Policy
 
-Effective Date: [Date]
+Effective Date: 2 December 2026
 
-1. Digital Goods Acknowledgment
-[App Name] utilizes an in-app digital wallet system. Users can purchase "Sadhana Energy" (digital tokens) to unlock premium features such as the "Aaj Ka Upay" and detailed astrological charts. Because these are digital goods, they are considered consumed immediately upon use.
+1. How Sadhana Energy Is Obtained
+Rashi Upay uses an in-app wallet called Sadhana Energy. Sadhana Energy is earned by watching rewarded advertisements served by Google AdMob. It is not sold. The app does not process card, UPI, or other payments, and it does not use Razorpay or any other payment gateway.
 
-2. Non-Refundable Transactions
-All purchases of Sadhana Energy are final and non-refundable once the energy has been successfully credited to your in-app wallet. We do not offer refunds for:
+Sadhana Energy can be used for premium features such as "Aaj Ka Upay" and detailed astrological charts. It has no cash value, cannot be exchanged for money, and is not a purchase.
 
-Energy that has already been spent to unlock remedies, charts, or other premium app features.
+2. No Payment Refunds
+There are no wallet top-ups, digital purchases, or payment transactions to refund or cancel. We do not refund money to a bank account, UPI ID, or card, because the app does not collect payment.
 
-Buyer's remorse or dissatisfaction with the astrological interpretations provided.
+We do not offer a monetary refund for:
 
-Accidental purchases where the energy remains in the wallet (unless required by local law).
+Sadhana Energy that has already been used for remedies, charts, or other premium features.
 
-3. Modification of Services, Features, and Pricing
-We continually expand and improve our application. We reserve the right to add new premium features, modify or restrict access to existing features, and introduce new monetization models (including subscriptions) at any time. We also reserve the right to adjust the pricing of wallet top-ups or the "Sadhana Energy" cost required to unlock specific features without prior notice. Previously purchased "Sadhana Energy" will remain valid in your wallet but will be subject to the updated feature costs at the time of use.
+Dissatisfaction with astrological interpretations.
 
-4. Eligible Refunds (Technical Failures)
-We will issue a full refund or manually credit the equivalent Sadhana Energy to your account in the following scenario:
+A rewarded advertisement that was watched. Watching a rewarded ad is not a payment.
 
-Payment Deducted but Not Credited: If a transaction fails due to a network error or technical glitch, and the funds are deducted from your bank account or card by Razorpay but the Sadhana Energy is not added to your [App Name] wallet.
+3. Energy Balance
+We store your current Sadhana Energy balance, as described in the Privacy Policy. We do not store payment transaction references, card details, or UPI PINs.
 
-5. Refund Process
-To claim a refund for a failed transaction, you must initiate the request within 7 days of the transaction date.
+If a rewarded advertisement does not credit Sadhana Energy as expected, you can contact us through our support channels. That request is not a payment refund, and we do not return money for advertisements.
 
-Contact our support team at [Support Email].
+4. Changes to Features
+We may add, modify, or restrict features, and we may change how much Sadhana Energy a feature requires. Sadhana Energy already in your wallet stays in the wallet and is subject to the amount required when you use a feature. Changing that amount is not a price change, a wallet top-up, or a refund.
 
-Include your Razorpay Transaction ID (sent to your email/SMS) and a screenshot of the deduction.
+5. Changes to this Policy
+We reserve the right to update or modify this Refund and Cancellation Policy at any time. Changes are effective when the updated policy is posted. Continued use of the app after a change means you accept the updated policy.
 
-Approved refunds will be processed back to the original payment method (Bank Account, UPI, or Credit Card) within 5 to 7 business days, depending on your bank's processing times.
-
-6. Changes to this Policy
-We reserve the right to update or modify this Refund and Cancellation Policy at any time to accommodate new paid features, pricing structures, or legal requirements. Changes will be effective immediately upon posting the updated policy within the app. Your continued use of the app and any digital purchases constitutes acceptance of the revised policy.
-
-7. Contact Us
-For any payment-related disputes or questions regarding this policy, please contact us at:
-
-Email: [Support Email]
-
-Operating Entity: [Your Company Name]
+6. Contact Us
+For questions about this policy, contact us through our support channels.
