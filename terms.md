@@ -1,43 +1,89 @@
-Terms and Conditions
-Last Updated: September 27, 2026
+# Terms of Use
 
-Welcome to Rashi Upay ("we," "our," or "us"). By downloading, installing, or using our mobile application, you agree to comply with and be bound by the following terms and conditions. Please read them carefully before using the app.
+**Rashi Upay**
 
-1. Acceptance of Terms
-By accessing or using Rashi Upay, you accept and agree to be bound by these Terms and Conditions and our Privacy Policy. If you do not agree to all of these terms, you must not use or access the application.
+Effective date: 17 December 2026
 
-2. Nature of Services
-Astrological & Spiritual Content: Rashi Upay provides astrological insights, horoscopes, remedies ("Upay"), and auspicious timings ("Muhurat") for informational, entertainment, and personal guidance purposes only.
+These terms are between you and Jatinder Singh (Silicon Cybernetics) ("we").
+By using Rashi Upay you agree to these terms and the Privacy Policy. If you
+do not agree, do not use the app.
 
-No Professional Guarantees: Astrological outputs and remedies are based on traditional systems. They do not constitute professional, medical, legal, or financial advice. We make no guarantees regarding specific outcomes or results from following the suggested remedies.
+These terms are published at
+https://siliconcybernetics.github.io/Rashi-Upay/terms
 
-3. Virtual Currency and Ad-Supported Model ("Sadhana Energy")
-Virtual Economy: The app utilizes a virtual economy system referred to as "Sadhana Energy." Energy is required to unlock premium insights, remedies, and features.
+## Age
 
-Acquiring Energy: Users can earn Sadhana Energy by interacting with rewarded advertisements provided by third-party ad networks (such as Google AdMob).
+Rashi Upay is for users who are 18 or older. We ask for your date of birth at
+sign-up, or on first open for an existing account. We do not knowingly create
+an account for anyone under 18. If the date of birth you enter is under 18, the
+app does not create an account and does not save that date. An existing
+account that is under 18 is deleted.
 
-No Cash Value: Virtual Sadhana Energy holds no real-world monetary value, cannot be exchanged for fiat currency, and is non-transferable.
+A parent or legal guardian may add a child's birth details as a profile.
+They are responsible for that consent, and they confirm that they are the
+child's parent or legal guardian and consent to adding the details. Those
+details are uploaded only after that confirmation. A profile saved before it
+stays on the device until they confirm.
 
-4. User Accounts and Data
-Account Creation: You may be required to sign in using authentication services (such as Firebase Authentication) to save your personal birth profiles, charts, and energy balances.
+If we learn that an under-18 person has an account, we delete it.
 
-Data Accuracy: You are responsible for ensuring that the birth details (date, time, and location) you provide are accurate to receive proper astrological calculations.
+## What the app is
 
-Privacy: Our collection and use of your personal data are governed by our Privacy Policy.
+Rashi Upay shows rashifal, remedies, muhurat, panchang, and mantras for
+spiritual and cultural guidance. This is not medical, legal, or financial
+advice. Consult a qualified professional for those decisions. Some daily
+readings are marked AI-assisted when they were generated with a language
+model. Astrology calculations are not a promise of any outcome.
 
-5. Third-Party Services and Advertisements
-Google AdMob: The app displays advertisements managed by Google AdMob. These third-party partners may use cookies or device identifiers to serve ads based on your prior visits to this or other apps.
+## Account and birth details
 
-External Links: The app may contain links to third-party websites or services that are not owned or controlled by Rashi Upay. We assume no responsibility for the content, privacy policies, or practices of any third-party sites.
+You may sign in with Google or email through Firebase Authentication. You
+are responsible for the accuracy of the name, email, and birth details you
+provide. Birth details are used as described in the Privacy Policy. They are
+never sold. They are sent to Navamsha (https://api.navamsha.in) to calculate
+a chart and to OpenStreetMap Nominatim when you search for a place.
 
-6. Intellectual Property
-All content included in the app—such as text, graphics, logos, button icons, audio clips, and software code—is the property of Rashi Upay and is protected by applicable intellectual property laws. You may not copy, modify, distribute, or reverse-engineer any part of the app without explicit written permission.
+## Sadhana Energy and ads
 
-7. Limitation of Liability
-To the maximum extent permitted by applicable law, Rashi Upay and its developers shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, arising out of your use or inability to use the application or services.
+Sadhana Energy is a virtual balance used to unlock some features. You can
+earn it by watching a rewarded advertisement from Google AdMob. It has no
+cash value, is not sold, and cannot be exchanged for money. We do not take
+card, UPI, or other payments in the app. Where Google requires it, ad
+consent is collected with the User Messaging Platform.
 
-8. Changes to Terms
-We reserve the right to modify or replace these Terms and Conditions at any time at our sole discretion. Any changes will be effective immediately upon posting the updated terms within the app or on our hosting platform. Your continued use of the app following any changes constitutes your acceptance of those changes.
+## Privacy and deletion
 
-9. Contact Us
-If you have any questions or concerns about these Terms and Conditions, please contact us through our support channels
+The Privacy Policy describes the information we collect, including account
+name and email and date, time, and place of birth, and the providers we use
+(Navamsha, OpenStreetMap Nominatim, Firebase Authentication, Firestore,
+Crashlytics, Remote Config, and AdMob/UMP).
+
+You can delete your account in the app under Settings → Account → Delete
+Account, send a request at https://forms.gle/HEdDgvvTHNaQ7QDt6, or follow
+https://siliconcybernetics.github.io/Rashi-Upay/delete-account
+Deletion in the app is immediate. Requests sent through the form or by email
+are completed within 48 hours.
+
+## Contact
+
+Jatinder Singh (Silicon Cybernetics)
+
+Email: initiate@siliconcybernetics.com
+
+Grievance Officer under the Information Technology Act, 2000 and rules made
+under it, and the Digital Personal Data Protection Act, 2023 and its rules as
+they apply: Jatinder Singh, initiate@siliconcybernetics.com
+
+## Other terms
+
+The app's text, audio, and code belong to Jatinder Singh (Silicon
+Cybernetics) or its licensors. Do not copy or reverse engineer the app
+except where the law allows it.
+
+To the extent the law allows, we are not liable for indirect or consequential
+loss arising from your use of the app or from following spiritual or
+astrological content.
+
+We may update these terms by posting a new version with a new effective
+date. These terms are governed by the laws of India, and the courts of
+Punjab have jurisdiction, subject to rights that cannot be waived.

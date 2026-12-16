@@ -1,44 +1,109 @@
-Privacy Policy
+# Privacy Policy
 
-Effective Date: 2 December 2026
+**Rashi Upay**
 
-1. Introduction
-Welcome to Rashi Upay ("we," "our," or "us"). We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application.
+Effective date: 17 December 2026
 
-2. Information We Collect
-To provide precise astrological calculations and maintain your app experience, we collect the following types of information:
+This policy describes how Jatinder Singh (Silicon Cybernetics) ("we") handles
+information when you use the Rashi Upay mobile app. It is published at
+https://siliconcybernetics.github.io/Rashi-Upay/privacy-policy
 
-Astrological Data: Date of birth, time of birth, and city/location of birth entered by you to generate birth profiles (Kundli), daily Rashifal, and timing alerts.
+## Who we are
 
-Wallet Data: Sadhana Energy in the in-app wallet is earned by watching rewarded advertisements served by Google AdMob. We do not sell Sadhana Energy, and we do not process card, UPI, or other payments for it. We do not use Razorpay or any other payment gateway. We store your current energy balance. We do not collect or store credit card details, UPI PINs, or payment transaction references.
+The app is operated by Jatinder Singh (Silicon Cybernetics).
 
-Usage & Device Data: We automatically collect device information (such as device model, OS version, and IP address) and usage statistics to improve app stability and serve relevant advertisements.
+Contact: initiate@siliconcybernetics.com
 
-3. How We Use Your Information
-We use the collected data for the following purposes:
+Grievance Officer under the Information Technology Act, 2000 and rules made
+under it, and the Digital Personal Data Protection Act, 2023 and its rules as
+they apply: Jatinder Singh, initiate@siliconcybernetics.com
 
-Generating personalized astrological insights, daily remedies (Upay), and accurate Panchang timings.
+## Information we collect
 
-Maintaining your Sadhana Energy balance, which is earned through rewarded Google AdMob advertisements, and applying that balance when you use premium features.
+**Account.** When you sign in we receive your name (if the sign-in provider
+sends one) and email address through Firebase Authentication.
 
-Sending you scheduled notifications for auspicious timings (if enabled).
+**Age.** We ask for your date of birth at sign-up, or on first open for
+existing users. That date is separate from a birth chart. We save it only
+after sign-in succeeds, and only when it shows you are 18 or older. If the
+date is under 18 we do not create an account and we do not save the date. If
+an existing account is under 18, we delete that account and its data.
 
-Diagnosing technical issues using Firebase Crashlytics.
+**Birth details.** If you save a chart we store the profile name, date of
+birth, time of birth, and place of birth. The place includes the city name and
+the coordinates and timezone needed to calculate the chart. A profile marked
+Child is uploaded only after the adult confirms they are that child's parent
+or legal guardian and consents to adding the details. Profiles saved before
+that confirmation stay on this device until the adult confirms.
 
-Delivering rewarded advertisements via Google AdMob.
+**App use.** Sadhana Energy earned from rewarded ads is stored on your device
+and, when you are signed in, a wallet field may exist on your account
+document. We do not sell Sadhana Energy and we do not collect card, UPI, or
+other payment details.
 
-4. Third-Party Services
-We employ market-standard third-party services that may collect information used to identify you. These services are governed by their respective privacy policies:
+**Diagnostics and ads.** If you leave "Share crash reports" on (it is on
+unless you turn it off in Settings), crash data is sent to Firebase
+Crashlytics. Google AdMob serves ads. Where required, Google's User Messaging
+Platform (UMP) collects an ads consent choice.
 
-Google Play Services & Firebase: For app hosting, database management, and crash reporting.
+## How we use it
 
-Google AdMob: For displaying rewarded advertisements, which is how Sadhana Energy is earned. AdMob may use device identifiers to serve targeted ads.
+We use this information to create and sign you in, to calculate a chart and
+daily guidance, to remember profiles on your account, to send optional
+reminders, to fix crashes, and to show ads. Birth details are never sold.
+They are processed by the service providers named below so the app can
+calculate your chart and look up a place.
 
-5. Data Deletion and Your Rights
-You have the right to request the deletion of your profiles and wallet data (your stored Sadhana Energy balance) at any time. You can delete individual birth profiles directly within the app's Profile Switcher. To request a complete erasure of all account data from our Firebase servers, please contact us at our support channels.
+## Service providers
 
-6. Changes to this Privacy Policy
-We reserve the right to update, amend, or modify this Privacy Policy at any time to reflect changes in our practices, the addition of new features, or legal obligations. We will notify you of any significant changes by posting the new policy in the app and updating the "Effective Date." Continued use of the app after such changes constitutes your consent to the updated policy.
+- **Navamsha** (https://api.navamsha.in) calculates the astrology chart from
+  date of birth, time of birth, place coordinates, and timezone.
+- **OpenStreetMap Nominatim** looks up a city when you search for a birth or
+  muhurat place. The search text is sent to Nominatim.
+- **Google Firebase Authentication** signs you in.
+- **Google Cloud Firestore** stores your account document and birth profiles
+  when you are signed in.
+- **Google Firebase Crashlytics** receives crash reports when that setting is
+  on.
+- **Google Firebase Remote Config** supplies app configuration.
+- **Google AdMob and the User Messaging Platform (UMP)** serve ads and, where
+  required, record your ad consent.
 
-7. Governing Law
-This Privacy Policy shall be governed by and construed in accordance with the laws of India, with jurisdiction in the courts of Punjab.
+## Age and children
+
+Rashi Upay is for users who are 18 or older. We do not knowingly create an
+account for anyone under 18. If we learn that an account belongs to someone
+under 18, we delete it.
+
+A parent or legal guardian who uses the app may add a child's birth details
+as a profile. They are responsible for that consent. The app asks them to
+confirm that they are the child's parent or legal guardian and that they
+consent to adding the child's details. Those details are uploaded only after
+that confirmation. A profile saved before it stays on the device until they
+confirm.
+
+## Your choices
+
+Settings includes the Privacy Policy, the Terms of Use, a control to turn
+crash reports off, and, where Google requires it, Privacy options for ad
+consent.
+
+## Data deletion
+
+In the app: Settings → Account → Delete Account. That deletes the Firebase
+login, cloud birth profiles, and the cloud account document (including the
+age declaration), and it deletes birth charts stored on the device.
+
+You can also send a deletion request at
+https://forms.gle/HEdDgvvTHNaQ7QDt6
+or follow https://siliconcybernetics.github.io/Rashi-Upay/delete-account
+You can email initiate@siliconcybernetics.com
+
+Deletion in the app is immediate. Requests sent through the form or by email
+are completed within 48 hours. See the deletion page for what Google may keep.
+
+## Changes and law
+
+We will post changes on the policy site and change the effective date. This
+policy is governed by the laws of India, and the courts of Punjab have
+jurisdiction, subject to rights that cannot be waived.
