@@ -2,7 +2,7 @@
 
 **Rashi Upay**
 
-Effective date: 17 December 2026
+Effective date: 23 December 2026
 
 This policy describes how Jatinder Singh (Silicon Cybernetics) ("we") handles
 information when you use the Rashi Upay mobile app. It is published at
@@ -43,14 +43,18 @@ other payment details.
 
 **Diagnostics and ads.** If you leave "Share crash reports" on (it is on
 unless you turn it off in Settings), crash data is sent to Firebase
-Crashlytics. Google AdMob serves ads. Where required, Google's User Messaging
-Platform (UMP) collects an ads consent choice.
+Crashlytics. Google AdMob serves ads, and the Meta (Facebook) App Events SDK
+records app installs and opens (using device/advertising identifiers and
+install referrer data) to measure our ad campaigns. Where required, Google's
+User Messaging Platform (UMP) collects an ads consent choice, and both AdMob
+and Meta App Events wait for that choice.
 
 ## How we use it
 
 We use this information to create and sign you in, to calculate a chart and
 daily guidance, to remember profiles on your account, to send optional
-reminders, to fix crashes, and to show ads. Birth details are never sold.
+reminders, to fix crashes, to show ads, and to measure app installs from our
+ads. Birth details are never sold.
 They are processed by the service providers named below so the app can
 calculate your chart and look up a place.
 
@@ -68,6 +72,8 @@ calculate your chart and look up a place.
 - **Google Firebase Remote Config** supplies app configuration.
 - **Google AdMob and the User Messaging Platform (UMP)** serve ads and, where
   required, record your ad consent.
+- **Meta Platforms (Facebook App Events SDK)** measures app installs and app
+  opens for ad attribution, subject to your ad consent choice where required.
 
 ## Age and children
 
